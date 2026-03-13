@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Chronos Elite for inquiries about our luxury timepieces">
+    <title>Contact Us - Chronos Elite</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3176/3176366.png">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-5">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-name">CHRONOS ELITE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="collections.html">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <h1>GET IN TOUCH</h1>
+        <p class="hero-subtitle">We're here to assist you with your luxury timepiece needs</p>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="product-section">
+        <div class="container">
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h2 class="philosophy-title mb-4">Send Us a Message</h2>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label" style="font-weight: 600; color: #1a1a1a;">Full Name *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label" style="font-weight: 600; color: #1a1a1a;">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label" style="font-weight: 600; color: #1a1a1a;">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="subject" class="form-label" style="font-weight: 600; color: #1a1a1a;">Subject *</label>
+                                    <select class="form-control" id="subject" name="subject" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="purchase">Purchase Information</option>
+                                        <option value="service">Service & Repair</option>
+                                        <option value="appointment">Schedule Appointment</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label" style="font-weight: 600; color: #1a1a1a;">Message *</label>
+                                <textarea class="form-control" id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="newsletter" name="newsletter">
+                                <label class="form-check-label" for="newsletter" style="color: #555;">
+                                    Subscribe to our newsletter for exclusive updates and new releases
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-luxury w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Boutiques Section -->
+    <section class="product-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Boutiques Worldwide</h2>
+                <p class="section-subtitle">Visit us at one of our exclusive locations</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=600&h=400&fit=crop" alt="New York" class="product-card-image">
+                        </div>
+                        <div class="product-card-content">
+                            <h3 class="product-card-title">New York</h3>
+                            <p class="feature-collection">Flagship Store</p>
+                            <p class="philosophy-text">
+                                <i class="fas fa-map-marker-alt" style="color: #d4af37;"></i> 123 Luxury Avenue<br>
+                                <i class="fas fa-phone" style="color: #d4af37;"></i> +1 (555) 123-4567<br>
+                                <i class="fas fa-clock" style="color: #d4af37;"></i> Mon-Sat: 10AM - 7PM
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop" alt="Paris" class="product-card-image">
+                        </div>
+                        <div class="product-card-content">
+                            <h3 class="product-card-title">Paris</h3>
+                            <p class="feature-collection">European Headquarters</p>
+                            <p class="philosophy-text">
+                                <i class="fas fa-map-marker-alt" style="color: #d4af37;"></i> 45 Rue de la Paix<br>
+                                <i class="fas fa-phone" style="color: #d4af37;"></i> +33 1 42 86 82 00<br>
+                                <i class="fas fa-clock" style="color: #d4af37;"></i> Mon-Sat: 10AM - 7PM
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&h=400&fit=crop" alt="Geneva" class="product-card-image">
+                        </div>
+                        <div class="product-card-content">
+                            <h3 class="product-card-title">Geneva</h3>
+                            <p class="feature-collection">Heritage Location</p>
+                            <p class="philosophy-text">
+                                <i class="fas fa-map-marker-alt" style="color: #d4af37;"></i> 12 Rue du Rhône<br>
+                                <i class="fas fa-phone" style="color: #d4af37;"></i> +41 22 908 08 08<br>
+                                <i class="fas fa-clock" style="color: #d4af37;"></i> Mon-Sat: 9AM - 6PM
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="philosophy-section py-5" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);">
+        <div class="container text-center">
+            <h2 class="section-title" style="color: #d4af37;">Explore Our Collections</h2>
+            <p class="section-subtitle" style="color: #ccc; margin-bottom: 3rem;">Discover the perfect timepiece that reflects your style</p>
+            <a href="collections.html" class="btn btn-luxury">View All Collections</a>
+        </div>
+    </section>
+
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
